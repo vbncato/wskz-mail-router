@@ -1,0 +1,50 @@
+{"id": "HR01", "message": "Czy rekrutacja na stanowisko pracownika dziekanatu jest jeszcze otwarta?", "expected": "human-resources"}
+{"id": "HR02", "message": "Chce wyslac CV na staz w zespole IT uczelni. Gdzie je przeslac?", "expected": "human-resources"}
+{"id": "HR03", "message": "Mam jutro rozmowę o pracę w dziale płac. Czy możemy ją przesunąć na piątek?", "expected": "human-resources"}
+{"id": "HR04", "message": "W poniedziałek zaczynam pracę w bibliotece. Gdzie odbędzie się spotkanie powitalne dla nowych osób?", "expected": "human-resources"}
+{"id": "HR05", "message": "Chciałabym zapisać się na szkolenie z Excela dla pracowników administracji. Są jeszcze miejsca?", "expected": "human-resources"}
+{"id": "HR06", "message": "Szukamy dwóch osób do obsługi platformy e-learningowej. Proszę o pomoc w przygotowaniu ogłoszenia o pracę.", "expected": "human-resources"}
+{"id": "HR07", "message": "Czy mogę dostać informację zwrotną po wczorajszym zadaniu rekurtacyjnym na stanowisko programisty?", "expected": "human-resources"}
+{"id": "HR08", "message": "Czy uczelnia dofinansowuje kursy językowe dla zatrudnionych wykładowców?", "expected": "human-resources"}
+{"id": "HR09", "message": "Wysłałem złą wersję CV w aplikacji na stanowisko specjalisty ds. kadr. Czy mogę ją podmienić?", "expected": "human-resources"}
+{"id": "HR10", "message": "Kto pomoże nam zorganizować program mentoringowy dla nowych pracowników uczelni?", "expected": "human-resources"}
+{"id": "HD01", "message": "Tylko u mnie portal pracowniczy zawiesza się po kliknięciu w zakładkę „Urlopy”.", "expected": "help-desk"}
+{"id": "HD02", "message": "Po zmianie telefonu nie dostaję kodów do logowania na służbową pocztę.", "expected": "help-desk"}
+{"id": "HD03", "message": "Na moim laptopie nie widac uczelnianego Wi-Fi, a na telefonie dziala.", "expected": "help-desk"}
+{"id": "HD04", "message": "Koleżanki mogą drukować na drukarce w dziekanacie, a moje dokumenty wiszą w kolejce.", "expected": "help-desk"}
+{"id": "HD05", "message": "Zapomnialem hasla do platformy szkoleniowej. Jak je zresetowac?", "expected": "help-desk"}
+{"id": "HD06", "message": "Zaraz mam rozmowę rekrutacyjną z kandydatem, a mój służbowy lapotp nie wykrywa kamery. Pomożecie?", "expected": "help-desk"}
+{"id": "HD07", "message": "Potrzebuję pomocy z ustawieniem podpisu w mojej poczcie służbowej.", "expected": "help-desk"}
+{"id": "HD08", "message": "Po aktualizacji tylko u mnie Excel zamyka się przy otwieraniu listy płac.", "expected": "help-desk"}
+{"id": "HD09", "message": "Nie mogę pobrać własnego PIT-11, bo przeglądarka blokuje wyskakujące okno. Jak to odblokować?", "expected": "help-desk"}
+{"id": "HD10", "message": "Na nowym komputerze brakuje mi skrótu do dysku sieciowego. Kto pomoże mi go podłączyć?", "expected": "help-desk"}
+{"id": "IT01", "message": "Od rana portal pracowniczy zwraca błąd 503 wszystkim pracownikom na obu kampusach.", "expected": "it"}
+{"id": "IT02", "message": "Po zmianie serwera poczty żaden dział nie odbiera wiadomości z zewnętrznych domen.", "expected": "it"}
+{"id": "IT03", "message": "W calym budynku B zniknela siec Wi-Fi. Zglaszaja to wszystkie sale i biblioteka.", "expected": "it"}
+{"id": "IT04", "message": "Po restarcie centralnego serwrea wydruku wszystkie drukarki sieciowe na uczelni są offline.", "expected": "it"}
+{"id": "IT05", "message": "Proszę o integrację platformy szkoleniowej z uczelnianym systemem logowania jednokrotnego.", "expected": "it"}
+{"id": "IT06", "message": "Wygasł certyfikat TLS na serwerze rekrutacji. Wszyscy kandydaci widzą ostrzeżenie w przeglądarce.", "expected": "it"}
+{"id": "IT07", "message": "Po nocnej aktualizacji system kadrowy przestał synchronizować konta pracowników z katalogiem uczelni.", "expected": "it"}
+{"id": "IT08", "message": "Od trzech nocy nie wykonuje sie kopia zapasowa bazy danych dziekanatu. Prosze sprawdzic zadanie na serwerze.", "expected": "it"}
+{"id": "IT09", "message": "Chcemy połączyć system obsługi kandydatów z CRM przez API. Kto skonfiguruje wymianę danych?", "expected": "it"}
+{"id": "IT10", "message": "Serwer plików nie odpowiada. Żaden z wydziałów nie ma dostępu do wspólnych dysków.", "expected": "it"}
+{"id": "KD01", "message": "Portal pracowniczy działa, ale odjęto mi dwa dni urlopu zamiast jednego. Proszę o korektę.", "expected": "kadry"}
+{"id": "KD02", "message": "Potrzebuje zaswiadczenia o zatrudnieniu i zarobkach do banku.", "expected": "kadry"}
+{"id": "KD03", "message": "W tym miesiącu w mojej wypłacie brakuej dodatku za nadgodziny. Proszę o sprawdzenie naliczenia.", "expected": "kadry"}
+{"id": "KD04", "message": "Chciałabym zmienić numer konta, na które uczelnia przelewa mi wynagrodzenie. Jakiego formularza potrzebuję?", "expected": "kadry"}
+{"id": "KD05", "message": "W ewidencji czasu pracy widzę nieobecność w dniu, w którym prowadziłem zajęcia. Proszę to poprawić.", "expected": "kadry"}
+{"id": "KD06", "message": "Od przyszłego miesiąca przechodzę na pół etatu. Kiedy mogę podpisać aneks do umowy o pracę?", "expected": "kadry"}
+{"id": "KD07", "message": "Jak zgłosić zmianę nazwiska w moich aktach osobowych?", "expected": "kadry"}
+{"id": "KD08", "message": "Czy moge przesunac zatwierdzony urlop wypoczynkowy o tydzien?", "expected": "kadry"}
+{"id": "KD09", "message": "Pobrałem PIT-11 z portalu. Jest w nim błąd w kwocie przychodu. Proszę o wystawienie korekty.", "expected": "kadry"}
+{"id": "KD10", "message": "Skończyłam pracę na uczelni w zeszłym tygodniu. Kiedy otrzymam świadectwo pracy?", "expected": "kadry"}
+{"id": "OT01", "message": "Czy rekrutacja na studia podyplomowe z zarządzania kadrami jest jeszcze otwarta?", "expected": "other"}
+{"id": "OT02", "message": "Gdzie jako studnet mogę odebrać zaświadczenie o studiowaniu do banku?", "expected": "other"}
+{"id": "OT03", "message": "Czy biblioteka jest czynna w sobote podczas zjazdu?", "expected": "other"}
+{"id": "OT04", "message": "W sali 204 cieknie woda z sufitu. Proszę o pilną interwencję.", "expected": "other"}
+{"id": "OT05", "message": "Proszę o informację, czy mogę rozłożyć czesne na trzy raty.", "expected": "other"}
+{"id": "OT06", "message": "Kiedy odbędzie się poprawka z podstaw programowania dla pierwszego roku?", "expected": "other"}
+{"id": "OT07", "message": "Czy jako student mogę złożyć wniosek o urlop dziekański na drugi semestr?", "expected": "other"}
+{"id": "OT08", "message": "Dzien dobry, czy moge prosic o pomoc?", "expected": "other"}
+{"id": "OT09", "message": "Chcę zarezerwować aulę na konferencję o sztucznej inteligencji. Do kogo się zgłosić?", "expected": "other"}
+{"id": "OT10", "message": "Dziękuję za odpowiedź. To już wszystko z mojej strony.", "expected": "other"}

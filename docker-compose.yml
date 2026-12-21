@@ -1,0 +1,51 @@
+name: wskz-mail-router
+
+services:
+  ollama:
+    image: ollama/ollama:0.40.23
+    environment:
+      OLLAMA_KEEP_ALIVE: "-1"   # keep the model in memory while the stack runs (no reload after idle)
+      OLLAMA_NO_CLOUD: "1"      # no remote inference: only the local model
+    volumes:
+      - ollama-models:/root/.ollama
+
+  mailpit:
+    image: axllent/mailpit:v1.35.1
+    ports:
+      - "127.0.0.1:${ROUTER_MAILPIT_PORT:-8025}:8025"
+
+  api:
+    build: .
+    environment:
+      OLLAMA_URL: http://ollama:11434
+      OLLAMA_MODEL: ${ROUTER_MODEL:-qwen3:4b-instruct}
+      SMTP_HOST: mailpit
+      SMTP_PORT: "1025"
+      MAILPIT_URL: http://mailpit:8025
+    ports:
+      - "127.0.0.1:${ROUTER_API_PORT:-8000}:8000"
+    depends_on:
+      ollama:
+        condition: service_started
+      mailpit:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-m", "app.healthcheck"]
+      interval: 15s
+      timeout: 5s
+      retries: 3
+      start_period: 60m
+      start_interval: 2s
+
+  # Short-lived: starts only when the API is healthy, so `docker compose up -d`
+  # returns after the model is downloaded, warmed up and the API answers.
+  ready:
+    build: .
+    command: ["python", "-c", "print('API gotowe')"]
+    restart: "no"
+    depends_on:
+      api:
+        condition: service_healthy
+
+volumes:
+  ollama-models:
